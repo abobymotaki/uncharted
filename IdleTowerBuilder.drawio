@@ -1,9 +1,15 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="CRLyJIstiCT9KzgFZuzt">
-    <mxGraphModel dx="1046" dy="601" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="872" dy="501" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
+        <mxCell id="yiNZ5haO9nG4lezx68Bp-2" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;width=160;height=30;" value="CORE GAME LOOP" vertex="1">
+          <mxGeometry height="390" width="735" x="125" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="yiNZ5haO9nG4lezx68Bp-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="START THE RUN&lt;div&gt;Spawn at the hub, walk to your plot&lt;/div&gt;" vertex="1">
+          <mxGeometry height="70" width="160" x="170" y="130" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
